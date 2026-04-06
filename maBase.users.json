@@ -1,0 +1,2 @@
+{"_id":{"$oid":"69cbea9e8e186b7a3601a6c3"},"nom":"paoline","email":"paoline@example.com","motdepasse":"$2b$10$CtjsXqLvfvt/A4T5h1leLuFzdx6Saqx.EPqfam01gwYNtnYxdZKza","cart":[],"__v":2}
+{"_id":{"$oid":"69cbee779cb31cb6b4e2da8d"},"nom":"test","email":"test@example.com","motdepasse":"$2b$10$kx91SNBMNl.yEFf/2lWGOeDnsmyJE0Lxz9AV1mk8ju3mZhGc1G6pe","cart":[],"__v":0}
