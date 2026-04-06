@@ -1,0 +1,400 @@
+html,body{
+    height: 100%;
+    margin: 0;
+
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex:1
+}
+footer .footer{
+    
+    text-align: center;
+    background-color: #ff4757;
+    padding :  15px;
+    width: 100%;
+    
+}
+footer p{
+    text-align: center;
+    color : white;
+    
+}
+
+.bouton_depart {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    border-radius: 18px;
+    background-color: #ff4757;
+    color: white;
+    border: none;
+    width: 50%;
+    font-size: 20px;
+    margin: 10px auto;
+    transition: all 0.3s ease;
+
+    
+}
+
+.bouton_depart:hover{
+    width: 47%;
+    background-color: #f0505d;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+
+header .navbar .container-fluid{
+    color : white;
+    
+    background-color: #ff4757;
+    
+    padding : 20px;
+    
+    
+    align-items: center;
+}
+
+
+li{
+    
+    list-style-type: none;
+    
+}
+header .navbar{
+    display: flex;
+    justify-content: space-between;
+    padding : 0px;
+    
+}
+#titre_site{
+    font-family: 'Love Me Chain V2 Monospaced', cursive;
+    font-size: 30px;
+    color : white;
+    margin: 10px 5px;
+
+    
+}
+
+.navbar-toggler-icon:hover{
+    cursor: pointer;
+}
+.navbar-toggler{
+    border-color: white;
+}
+.texte_centre{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+.produit_phare{
+    padding : 30px 0px;
+    margin-bottom: 20px;
+    background : linear-gradient(180deg, white, rgb(244, 196, 137));
+    border-radius: 20px;
+    margin: 20px 10px;
+    text-align: center;    
+}
+
+.produit_phare h1{
+    font-family: 'Love Me Chain V2 Monospaced', cursive;
+    color : #51151a;
+    margin-bottom: 20px;
+}
+
+
+
+button{
+    transition: all 0.3s ease;
+}
+
+@media(max-width: 480px) {
+    #titre_site{
+        font-size: 28px;
+    }
+    .bouton_depart{
+        height: auto;
+    }
+
+}
+#navbarNav{
+    align-items: center;
+
+}
+form.d-flex input[type="search"] {
+    display: flex;
+   flex-grow: 3;
+}
+.barre_recherche {
+    margin-top: 14px;
+}
+
+#welcome {
+  font-size: 5rem;
+  animation: fade 1.5s ease-in-out infinite;
+  text-align: center;
+  margin: 10px 0px 10px 0px;
+  color : #ff4757;
+  font-family: "Love Me Chain V2 Monospaced", cursive;
+}
+
+@keyframes fade {
+  0% { opacity: 0 }
+  50% { opacity: 1 }
+  100% { opacity: 0 }
+}
+
+.compte {
+    position : relative; 
+    top : -30%; 
+}
+
+@media(max-width: 1200px) {
+    .compte {
+        top : -20%;
+    }
+}
+
+.top-img {
+  background: linear-gradient(180deg, #ff4757, white);
+}
+
+.top-img img {
+  filter: drop-shadow(0px 10px 20px rgba(1,1,1,1.8));
+}
+
+.texte_centre {
+    font-size : 1.5rem;
+    background : linear-gradient(90deg, #f62334, #ff8590, #f72b3c); 
+    background-size: 200%;
+    -webkit-background-clip : text;
+    -webkit-text-fill-color : transparent;
+    animation : gradient 3s ease infinite;
+    font-weight: bold; 
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.poke-card {
+    width: 100%;
+    border-radius: 18px;
+    padding: 12px;
+    background: linear-gradient(135deg, #ef3915, #fceabb, #ef3915);
+    border: 4px solid #d4a017;
+    box-shadow: 0 0 25px rgba(0,0,0,0.25);
+    position: relative;
+    overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+    margin-top : 20px; 
+}
+
+/* Effet holographique */
+.poke-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        rgba(255,255,255,0.2),
+        rgba(255,255,255,0),
+        rgba(255,255,255,0.2)
+    );
+    opacity: 0.4;
+    mix-blend-mode: screen;
+    pointer-events: none;
+}
+
+/* Effet de brillance au hover */
+.poke-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 35px rgba(255,215,0,0.6);
+}
+
+/* Titre façon Pokémon */
+.poke-title {
+    font-family: 'Pokemon Solid', sans-serif;
+    font-size: 1.6rem;
+    color: #2a2a2a;
+    text-shadow: 2px 2px 0px #f7e36a;
+    margin-bottom: 10px;
+}
+
+/* Cadre intérieur */
+.poke-inner {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    border: 3px solid #e6c34d;
+}
+
+/* Carrousel dans la carte */
+.poke-carousel img {
+    border-radius: 10px;
+}
+
+/* Texte */
+.poke-desc {
+    font-size: 0.95rem;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* Bouton */
+.poke-btn {
+    background: linear-gradient(135deg, #ffcb05, #f7a600);
+    border: none;
+    color: #2a2a2a;
+    font-weight: bold;
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.poke-btn:hover {
+    background: linear-gradient(135deg, #ffe680, #ffcb05);
+    transform: scale(1.02);
+}
+
+.produit_phare {
+    position: relative;
+    overflow: hidden; /* pour couper l’herbe proprement */
+}
+
+.herbe-svg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+#produitPhare {
+    position: relative;
+    z-index: 2; /* la carte passe devant l’herbe */
+}
+
+/* Media Queries pour responsive */
+@media (max-width: 768px) {
+    #titre_site {
+        font-size: 24px;
+    }
+
+    .bouton_depart {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    .bouton_depart:hover {
+        width: 75%;
+        font-size: 19px;
+    }
+
+    #welcome {
+        font-size: 3rem;
+    }
+
+    .texte_centre {
+        font-size: 1.2rem;
+    }
+
+    .compte {
+        top: -10%;
+    }
+
+    .poke-title {
+        font-size: 1.4rem;
+    }
+
+    .poke-desc {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header .navbar .container-fluid {
+        padding: 10px;
+    }
+
+    #titre_site {
+        font-size: 20px;
+        margin: 5px;
+    }
+
+    form.d-flex {
+        margin: 5px 0;
+    }
+
+    form.d-flex input[type="search"] {
+        font-size: 14px;
+    }
+
+    .bouton_depart {
+        width: 90%;
+        font-size: 16px;
+        padding: 15px;
+    }
+
+    .bouton_depart:hover {
+        width: 85%;
+        font-size: 17px;
+    }
+
+    #welcome {
+        font-size: 2.5rem;
+        margin: 20px 0;
+    }
+
+    .texte_centre {
+        font-size: 1rem;
+    }
+
+    .compte {
+        top: 0;
+    }
+
+    .produit_phare {
+        margin: 10px 5px;
+        padding: 20px 10px;
+    }
+
+    .poke-card {
+        margin-top: 10px;
+    }
+
+    .poke-title {
+        font-size: 1.2rem;
+    }
+
+    .poke-desc {
+        font-size: 0.85rem;
+    }
+
+    .poke-btn {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+

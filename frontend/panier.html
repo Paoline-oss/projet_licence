@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Page-d'un-produit</title>
+        <meta name="description" content="Page produit du projet.">
+        <meta name="author" content="Paoline Bouvy">
+        
+
+        <!-- Fonts & styles -->
+        <link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/love-me-chain-v2-monospaced" type="text/css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style_accueil.css">
+        <link rel="stylesheet" href="style_panier.css">
+    </head>
+    <header>
+        <div id="navbar"></div>
+        <div id="navbar_retour"></div>
+    </header>
+    <body>
+        <div class="container py-5 all">
+            <h1 class="text-center mb-4 poke-title">Mon Panier</h1>
+
+            <div id="cartContainer" class="row g-4 justify-content-center"></div>
+
+            <div class="total-box text-center mt-5">
+                <h3>Total : <span id="totalPrice">0</span> €</h3>
+                <button class="btn btn-success mt-3">Passer la commande</button>
+            </div>
+        </div>
+
+    </body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="/ChargementNavbar.js" defer></script>
+    <script src="ChargementNavbar_retour.js" defer></script>
+    <script src="panier.js" defer></script>
+
+</html>

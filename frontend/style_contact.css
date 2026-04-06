@@ -1,0 +1,97 @@
+.modal {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+    background: white;
+    width: 300px;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.btn-per  {
+    border-color: #ff4757; 
+    transition: all 0.3s ease; 
+    justify-content: center;
+    display: flex;
+
+    margin-top: 20px;
+}
+.btn-per:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.card{
+    display: flex;
+
+    text-align: center;
+    justify-content: center;
+    border: none;
+}
+.card img{
+    width: 50%;
+    margin: 0 auto;
+}
+.card p{
+    margin: 0 auto;
+    width: 70%;
+
+}
+.flex-column{
+    align-items: center;
+}
+
+/* Media Queries pour responsive */
+@media (max-width: 768px) {
+    .modal-content {
+        width: 80%;
+        margin: 20% auto;
+        padding: 15px;
+    }
+
+    .card img {
+        width: 60%;
+    }
+
+    .card p {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .modal-content {
+        width: 90%;
+        margin: 25% auto;
+        padding: 10px;
+    }
+
+    .close {
+        font-size: 20px;
+    }
+
+    .card img {
+        width: 70%;
+    }
+
+    .card p {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .btn-per {
+        margin-top: 15px;
+    }
+}

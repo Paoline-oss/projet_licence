@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil</title>
+
+    <!--Fonts & styles-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/love-me-chain-v2-monospaced" type="text/css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_profil.css">
+    <link rel="stylesheet" href="style_accueil.css">
+</head>
+<body>
+    <header><div id="navbar"></div></header>
+    <div id="navbar_retour"></div>
+    <main>
+                <div class="row rounded-4 overflow-hidden profil-container">
+
+                <!--premiére ligne-->
+                    <div class="col-md-6 p-4 left-panel d-flex flex-column">
+                        <h1 class="hi-class">Hi, <span id="nom"></span> ! </h1>
+                        <div class="mes-infos">
+                            <h2>-Mes informations-</h2>
+                            <div class="sep-wrapper">
+                                <span class="sep-line"></span>
+                                <span class="sep-dot"></span>
+                                <span class="sep-line"></span>
+                            </div>
+
+                            <p class="Nom"><strong>Nom : </strong><span id="nom"></span></p>
+                            <p class="Email"><strong>Email :</strong> <span id="email"></span></p>
+                            <button type="button" class="btn btn-dark w-30 rounded-pill py-2 fw-semibold info-btn" onclick="openPopupInfo()">Modifier mes informations</button>
+                            <button type="button" class="btn btn-dark w-30 rounded-pill py-2 fw-semibold info-btn mdp-btn" onclick="openPopupMDP()">Modifier mon mot de passe</button>
+                            <button id="logoutButton" type="button" class="btn btn-outline-danger w-30 rounded-pill py-2 fw-semibold mt-3">Déconnexion</button>
+                        </div>
+                        <div class="mes-commandes">
+                            <h2>-Mes commandes-</h2>
+                            <div class="sep-wrapper">
+                                <span class="sep-line"></span>
+                                <span class="sep-dot"></span>
+                                <span class="sep-line"></span>
+                            </div>
+
+                            <p class="Nom"><strong>Anciennes commandes : </strong></p>
+
+                            <!-- Carte d'une commande-->
+                            <div class="order-card d-flex align-items-start gap-3">
+                                <div class="order-main flex-grow-1">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="order-title m-0">Commande #12345</h5>
+                                    <span class="order-price">59,90 €</span>
+                                    </div>
+
+                                    <p class="order-date mb-2">Passée le 27/03/2026</p>
+
+                                    <ul class="order-items mb-0">
+                                    <li>Gourde Arboc x1</li>
+                                    <li>PC Leviator x1</li>
+                                    <li>Gourde Pokéball x2</li>
+                                    </ul>
+                                </div>
+
+                                <div class="order-actions d-flex flex-column justify-content-between">
+                                    <button class="btn btn-outline-dark btn-sm rounded-pill order-help-btn">
+                                    Besoin d'aide ?
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!--    Deuxième carte-->
+                                <div class="order-card d-flex align-items-start gap-3">
+                                <div class="order-main flex-grow-1">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h5 class="order-title m-0">Commande #12345</h5>
+                                    <span class="order-price">59,90 €</span>
+                                    </div>
+
+                                    <p class="order-date mb-2">Passée le 27/03/2026</p>
+
+                                    <ul class="order-items mb-0">
+                                    <li>Gourde Arboc x1</li>
+                                    <li>PC Leviator x1</li>
+                                    <li>Gourde Pokéball x2</li>
+                                    </ul>
+                                </div>
+
+                                <div class="order-actions d-flex flex-column justify-content-between">
+                                    <button class="btn btn-outline-dark btn-sm rounded-pill order-help-btn">
+                                    Besoin d'aide ?
+                                    </button>
+                                </div>
+                            </div>
+
+
+                            <p class="Email"><strong>Nous contacter : </strong> <span id="email"></span></p>
+                            <p class="ninten-mail">
+                                <img src="/mail.svg"/>            
+                                pokemort@example.com</p>
+
+                            <p class="ninten-phone">
+                                <img src="/phone.svg"/>            
+                                03 XX XX XX XX</p>
+                            <p class="autre-comm Email"><strong>Ou alors :</strong></p>
+                            <button onclick="openPopupContact()" type="submit"class="btn btn-dark w-30 rounded-pill py-2 fw-semibold info-btn">Formulaire de contact</button>
+
+                        </div>
+                    </div>
+                    <div class="col-md-6 p-5 bg-white commande ">
+                        <div class="container py-2 d-flex align-items-center gap-4 ">
+                            <div class="logo-circle logo-ninten "><img src="/logo.png" style="width: 80%; height: 80%; object-fit: cover;" class="profil-logo"></div>
+                            <h5 class="m-0 fw-bold row titre_login">NINTEN-MORT</h5>
+                        </div>
+                            <div id="carouselExampleFade" 
+                            class="carousel slide carousel-fade illustration-carousel "
+                            data-bs-ride="carousel"
+                            data-bs-interval="1500">
+
+                            <div class="carousel-inner ">
+                                <div class="carousel-item active">
+                                    <img src="/GourdeArboc.webp" class="d-block w-100" alt="gourdedearboc">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="/PCLeviator.webp" class="d-block w-100" alt="PCLeviator">
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="/GourdePokeball.webp" class="d-block w-100" alt="gourde pokeball">
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>        
+
+
+    </main>
+    
+    <!-- pop up formulaire de contact-->
+     <div class="popup-overlay" id="popup">
+        <div class="popup-content">
+                <button class="popup-close" id="closePopupContact">✖</button>
+        
+                <h2>Nous Contacter</h2>
+                <p>Merci de remplir ce formulaire</p>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="contactSubject">Sujet</label>
+                        <input type="text" id="contactSubject" class="form-control"
+                        placeholder="Remboursement, Aide, Livraison, ..."/>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactText">Quelle-est votre demande ?</label>
+                        <input type="text" id="contactText" class="form-control text-de-contact"
+                        placeholder="Ma livraison n'apparaît pas dans mes commandes, ..."
+                        style="
+                            min-height: 200px;
+                            resize : vertical; 
+                        "/>
+                        <button id="ContactButton" type="submit"class="btn btn-dark w-30 rounded-pill py-2 fw-semibold pop-up-btn">Envoyer</button>
+                    </div>
+                </form>
+
+            </div>
+            </div>
+
+            <!-- popuInfo-->
+             <div class="popup-overlay" id="popupInfo">
+        <div class="popup-content">
+                <button class="popup-close" id="closePopupInfo">✖</button>
+        
+                <h2>Changer mes informations :</h2>
+                <p>Changer mon nom :</p>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="contactSubject">Nom</label>
+                        <input type="text" id="NameText" class="form-control"
+                        placeholder="Sacha de Bourg Palette"/>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactText">Changer mon Email</label>
+                        <input type="email" id="EmailText" class="form-control text-de-contact"
+                        placeholder="Sacha_pokemon@example.com"/>
+                        <button id="infoButton" type="button" class="btn btn-dark w-30 rounded-pill py-2 fw-semibold pop-up-btn info-btn-pop">Valider</button>
+                    </div>
+                </form>
+
+            </div></div>
+
+            <!-- popuMDP-->
+             <div class="popup-overlay" id="popupMDP">
+        <div class="popup-content">
+                <button class="popup-close" id="closePopupMDP">✖</button>
+        
+                <h2>Changer mon mot de passe :</h2>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="contactSubject">Mot de passe actuel :</label>
+                        <input type="password" id="oldMDP" class="form-control"
+                        placeholder=""/>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactText">Nouveau mot de passe : </label>
+                        <input type="password" id="newMDP" class="form-control text-de-contact"
+                        placeholder=""/>
+                        <label for="contactText">Entrez le à nouveau : </label>
+                        <input type="password" id="newMDP2" class="form-control text-de-contact"
+                        placeholder=""/>
+                        <button id="mdpButton" type="button" class="btn btn-dark w-30 rounded-pill py-2 fw-semibold pop-up-btn info-btn-pop">Valider</button>
+                    </div>
+                </form>
+
+            </div></div>
+
+
+
+</body>
+    <script src="Profil.js" defer></script>
+    <script src="ChargementNavbar.js" defer></script>
+    <script src="ChargementNavbar_retour.js" defer></script>
+</html>

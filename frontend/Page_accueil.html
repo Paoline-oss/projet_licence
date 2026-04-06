@@ -1,0 +1,88 @@
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page d'accueil — Mon projet</title>
+    <meta name="description" content="Page d'accueil du projet.">
+    <meta name="author" content="Paoline Bouvy">
+    
+
+    <!-- Fonts & styles -->
+     <link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/love-me-chain-v2-monospaced" type="text/css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style_accueil.css">
+</head>
+<body>
+    <header>
+        <div id="navbar"></div>
+    </header>
+    
+    <main>
+        <div class="top-img">
+        <img src="/titre.png" alt="image bannière" class="img-fluid" width="100%">
+        </div>
+ <!--vu que l'on a Express le src n' plus le /public car dans index.js on a app.use(express.static("public"));-->
+        <div id="welcome" class="bonjour">Добро пожаловать</div>
+        <div class="texte_centre">
+            <p>
+                Ninten-Mort, votre boutique en ligne dédiée aux autocollant de vos jeux vidéo les plus connus.<br>
+                Pour décorer vos objets, retrouver nos autocollant, dans plusieurs format et différents matériaux.<br>
+                Ninten-Mort, c'est la passion des jeux vidéo collée partout !
+            </p>
+        </div>
+         <button class="bouton_depart" id="discoverProduct">
+            Découvrir nos produits
+        </button>
+
+        <div class="produit_phare text-center my-5 position-relative">
+            <h1 class="mb-4">Produits phare du moment</h1>
+
+            <!-- Conteneur centré -->
+            <div id="produitPhare" class="row g-4 justify-content-center"></div>
+            <svg class="herbe-svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <defs>
+            <linearGradient id="grassGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#4CAF50"/>
+                <stop offset="50%" stop-color="#2E7D32"/>
+                <stop offset="100%" stop-color="#1B5E20"/>
+            </linearGradient>
+        </defs>
+        <path fill="url(#grassGradient)" d="
+            M0,160 
+            L40,120 70,160 
+            L120,110 150,160 
+            L210,100 240,160
+            L300,110 330,160
+            L390,90 420,160
+            L480,100 510,160
+            L570,110 600,160
+            L660,95 690,160
+            L750,105 780,160
+            L840,100 870,160
+            L930,110 960,160
+            L1020,95 1050,160
+            L1110,105 1140,160
+            L1200,160 
+            L1200,200 
+            L0,200 Z
+        "/>
+    </svg>
+        </div>
+
+        
+        
+           
+        
+    </main>
+
+    <footer>
+        <div class="footer">
+        <p>&copy; 2026 Mon projet de fin d'année. Tous droits réservés.</p>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="/ChargementNavbar.js" defer></script>
+    <script src ="accueil.js"></script>
+</body>
